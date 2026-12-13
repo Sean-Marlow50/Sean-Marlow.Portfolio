@@ -1,6 +1,6 @@
 # Sean Marlow
 
-<img src="images/Head_Shot.png" width="200" alt="Sean Marlow Headshot">
+<img src="images/Head_Shot.png" width="100" alt="Sean Marlow Headshot">
 
 Computer Science | Data Science | Student-Athlete
 
