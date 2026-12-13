@@ -33,6 +33,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 - Linux
 - Full Stack Software Development
 - Data Analysis
+- MIPS
 
 ### Professional Skills
 
@@ -60,7 +61,9 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 **Action:** I utilized my skills in python, full stack software development, and newly gained knowledge of streamlit to improve the applications user interface. I worked on specific food selection functionality, orginizing the fridge given communication with our Sustainability leader, and and imporved the overall layout. Throiugh this rocess, I collabroated with my teammates using GitHub. 
 
-**Result:** These improvements helped create a more organized and user-friendly application. From this experiences, my technical problem-solving skills, teamwork communication, and user-centered design skills where all strengthened. 
+**Result:** These improvements helped create a more organized and user-friendly application. From this experiences, my technical problem-solving skills, teamwork communication, and user-centered design skills where all strengthened.
+
+**Figure:**
 
 ### 2. Cybersecurity Internship
 
@@ -78,6 +81,8 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 **Result:** Through my flexibility, adaptability, and technical problem-solving skills, I helped bring employee endpoints up to date with appropriate system configurations and firewall settings. I also helped prepare the necessary documentation for the audit. I completed my responsibilities before the crucial deadline, strengthening both my technical cybersecurity knowledge and my ability to collaborate with individuals from different backgrounds.
 
+**Figure:**
+
 ### 3. Collegiate Baseball
 
 <img src="images/Baseball_UST.jpg" width="300">
@@ -94,6 +99,8 @@ Creating a winning culture takes more than just the individuals producing on the
 
 I now approach academic and professional environments with this same mindset. Even when I am not the most experienced or knowledgeable person in the room, I recognize that I can still make meaningful contributions, support those around me, and continue developing my own abilities.
 
+**Figure:**
+
 ### 4. CutThroatVisuals Database Project
 
 <img src="images/CutThroutVisuals_Logo.png" width="300">
@@ -102,13 +109,7 @@ I now approach academic and professional environments with this same mindset. Ev
 
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
-**Situation:**
-
-**Obstacle:**
-
-**Action:**
-
-**Result:**
+**Figure:**
 
 ### 5. Destination Imagine internship
 
@@ -118,13 +119,7 @@ I now approach academic and professional environments with this same mindset. Ev
 
 **Keywords:** WordPress, AI web development, Creativity
 
-**Situation:**
-
-**Obstacle:**
-
-**Action:**
-
-**Result:**
+**Figure:**
 
 ## Resume
 
