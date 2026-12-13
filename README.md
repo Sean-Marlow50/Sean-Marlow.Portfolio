@@ -65,6 +65,8 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 **Figure:**
 
+**Link:** [Fridge Friends](https://fridge-sort-capstone-nrfxptq3qnle8z7wmbjshq.streamlit.app/?embed=true)
+
 ### 2. Cybersecurity Internship
 
 <img src="images/Cornerstone_Logo.png" width="300">
@@ -120,6 +122,8 @@ I now approach academic and professional environments with this same mindset. Ev
 **Keywords:** WordPress, AI web development, Creativity
 
 **Figure:**
+
+**Link:** [DI Colorado](https://www.dicolorado.com/)
 
 ## Resume
 
