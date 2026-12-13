@@ -60,7 +60,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 2. Cybersecurity Internship
 
-![Cybersecurity]()
+![Cybersecurity](Cornerstone_Logo.jpg)
 
 **Keywords:** CMMC level 2, Cybersecurity, TeamWork
 
@@ -74,7 +74,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 3. Collegiate Baseball
 
-![Baseball]()
+![Baseball](Baseball_UST.jpg)
 
 **Keywords:** Teamwork, Time management, Leadership, flexibility
 
@@ -88,7 +88,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 4. CutThroutVisuals Database Project
 
-![CutThroutVisuals]()
+![CutThroutVisuals](CutThroutVisuals_Logo.png)
 
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
@@ -102,7 +102,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 5. Destination Imagine internship
 
-![Destination_Imagination]() 
+![Destination_Imagination](DIColorado_Logo.png) 
 
 **Keywords:** WordPress, AI web development, Creativity
 
