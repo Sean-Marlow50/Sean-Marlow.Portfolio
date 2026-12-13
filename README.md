@@ -60,7 +60,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 2. Cybersecurity Internship
 
-![Cybersecurity](images/Cornerstone_Logo.jpg)
+![Cybersecurity](images/Cornerstone_Logo.png)
 
 **Keywords:** CMMC level 2, Cybersecurity, TeamWork
 
