@@ -1,5 +1,7 @@
 # Sean Marlow
 
+(images/Head_Shot.png)
+
 Computer Science | Data Science | Student-Athlete
 
 University of St. Thomas
