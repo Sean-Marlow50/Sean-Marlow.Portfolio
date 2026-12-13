@@ -14,7 +14,9 @@ University of St. Thomas
 
 ## About Me
 
-My name is Sean Marlow; I go to the University of St. Thomas. I am a Division I baseball player getting my degrees in Computer Science and Data Science. Throughout my college career I have developed many unique skills to best get work done in hard situations. I have had countless hours of late-night bus rides getting homework and projects completed with my laptop on my lap on a bus driving back from numerous cities. 
+My name is Sean Marlow, and I am a Division I baseball player at the University of St. Thomas pursuing degrees in Computer Science and Data Science. Throughout my college career, I have developed a unique combination of technical and professional skills that allow me to perform effectively in challenging situations. I have spent countless hours on late-night bus rides completing homework and programming projects with my laptop on my lap while traveling back to St. Pual from cities across the country. Balancing the demands of collegiate athletics with a challenging academic workload has taught me discipline, adaptability, time management, and perseverance.
+
+My academic experiences have developed my passion for problem-solving, technology, and cybersecurity, while my athletic experiences have strengthened my ability to communicate, collaborate, and perform under pressure. The combination of these experiences has shaped me into someone who embraces challenges, values continuous learning, and is committed to finding solutions even in difficult circumstances. I hope to carry these qualities into my professional career.
 
 ---
 
@@ -27,7 +29,7 @@ My name is Sean Marlow; I go to the University of St. Thomas. I am a Division I 
 - R
 - Git and GitHub
 - Linux
-- Software Development
+- Full Stack Software Development
 - Data Analysis
 
 ### Professional Skills
