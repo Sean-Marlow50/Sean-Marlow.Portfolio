@@ -118,7 +118,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ---
 
-[View_My_Resyme_(pdf)](images/Sean_Marlow_Resume_.pdf)
+[View_My_Resyme_(pdf)](Sean_Marlow_Resume_.pdf)
 
 ---
 
