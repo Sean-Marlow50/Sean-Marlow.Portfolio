@@ -116,7 +116,7 @@ My name is Sean Marlow; I go to the University of St. Thomas. I am a Division I 
 
 ---
 
-[View_My_Resyme_(pdf)](resume.pdf)
+[View_My_Resyme_(pdf)](Sean_Marlow_Resume_.pdf)
 
 ---
 
