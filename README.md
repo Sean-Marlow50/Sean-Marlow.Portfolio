@@ -50,47 +50,55 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 <img src="images/Fridge_Friends_Logo.png" width="300">
 
+**Description:** Senior cap stone project developing an application to best serve the student body to build knowledge of proper fridge sorting.
+
 **Keywords:** Python, Streamlit, software, full stack development, Teamwork
 
-**Situation:**
+**Situation:** During my senior cap stone course at the University of St. Thomas, my team developed Fridge Friends, an application destion to help users properly orginze their food and cut down on food waste. 
 
-**Obstacle:**
+**Obstacle:** One of the challenged Fridge Friends ran into while creating this application was the UI design. With so many different working parts we had trouble being able to best stylize the format: while also making it visually pleasing and not making the application overly complicated. 
 
-**Action:**
+**Action:** I utilized my skills in python, full stack software development, and newly gained knowledge of streamlit to improve the applications user interface. I worked on specific food selection functionality, orginizing the fridge given communication with our Sustainability leader, and and imporved the overall layout. Throiugh this rocess, I collabroated with my teammates using GitHub. 
 
-**Result:**
+**Result:** These improvements helped create a more organized and user-friendly application. From this experiences, my technical problem-solving skills, teamwork communication, and user-centered design skills where all strengthened. 
 
 ### 2. Cybersecurity Internship
 
 <img src="images/Cornerstone_Logo.png" width="300">
 
-**Keywords:** CMMC level 2, Cybersecurity, TeamWork
+**Description:** Cybersecurity internship through a government contracting company
 
-**Situation:**
+**Keywords:** Cybersecurity, CMMC Level 2, system configuration, teamwork, communication, adaptability, technical problem-solving
 
-**Obstacle:**
+**Situation:** I joined CornerStone Technologies during a crucial moment for the company as it prepared for an upcoming CMMC Level 2 audit. I was brought on to develop an understanding of the cybersecurity requirements associated with CMMC Level 2 and how those requirements apply to government contractors like ConerStone.
 
-**Action:**
+**Obstacle:** After working to bring company policies up to date, one of my biggest challenges was applying what I had learned to employees' endpoints. In one particular instance, I worked with an employee from a different cultural background than my own. I needed to communicate effectively and respectfully while updating her endpoint configurations without significantly disrupting her work, especially given our time constraints.e. 
 
-**Result:**
+**Action:** I made it my priority to complete the necessary configurations efficiently while maintaining the required security standards. Working in cybersecurity, particularly within government contracting, requires strong teamwork and communication. I communicated with the employee over the phone, walking her through the configuration process step by step and applying my technical knowledge of CMMC Level 2 requirements. I adapted my communication and problem-solving approach to accommodate her needs while working toward the upcoming company-wide audit.
+
+**Result:** Through my flexibility, adaptability, and technical problem-solving skills, I helped bring employee endpoints up to date with appropriate system configurations and firewall settings. I also helped prepare the necessary documentation for the audit. I completed my responsibilities before the crucial deadline, strengthening both my technical cybersecurity knowledge and my ability to collaborate with individuals from different backgrounds.
 
 ### 3. Collegiate Baseball
 
 <img src="images/Baseball_UST.jpg" width="300">
 
-**Keywords:** Teamwork, Time management, Leadership, flexibility
+**Description:** Catcher at a division I baseball program
 
-**Situation:**
+**Keywords:** Teamwork, Time management, Leadership, Flexibility, Work Ethic
 
-**Obstacle:**
+**Failure Story** I was given the opportunity to play Division I baseball at the University of St. Thomas. However, my baseball career did not go as I had originally planned. I have played a combined 11 games throughout my three years on the roster. I had teammates who were ahead of me in skill and experience, which led to me redshirting my sophomore year (not competing while preserving a year of eligibility).
 
-**Action:**
+Throughout my challenging years as a bench player, I have experienced significant personal growth in teamwork, time management, leadership, humility, and work ethic. Not being able to contribute on the field helped me recognize the importance of finding another role within the team and owning that role. I made it my goal to lead from the dugout, pick up teammates whenever they needed support, and create an environment that gave our team the best opportunity to win, even when my number was not called.
 
-**Result:**
+Creating a winning culture takes more than just the individuals producing on the field. I learned this on a deeply personal level. I discovered aspects of leadership and humanity that did not require a bat or glove in my hands, but instead relied on my words and actions. This experience taught me that my value to a team is not solely determined by my individual accomplishments, but also by my ability to contribute to the success of those around me.
 
-### 4. CutThroutVisuals Database Project
+I now approach academic and professional environments with this same mindset. Even when I am not the most experienced or knowledgeable person in the room, I recognize that I can still make meaningful contributions, support those around me, and continue developing my own abilities.
+
+### 4. CutThroatVisuals Database Project
 
 <img src="images/CutThroutVisuals_Logo.png" width="300">
+
+**Description:** Developed a full stack website utilizing a DB backend to store and update different information for the photography company Cut Throat Visuals
 
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
@@ -105,6 +113,8 @@ My academic experiences have developed my passion for problem-solving, technolog
 ### 5. Destination Imagine internship
 
 <img src="images/DIColorado_Logo.png" width="300">
+
+**Description:** Interned for a non-profit organization improving and automatic the internal systems and the comany website 
 
 **Keywords:** WordPress, AI web development, Creativity
 
