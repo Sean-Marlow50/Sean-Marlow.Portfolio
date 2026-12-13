@@ -115,7 +115,7 @@ I now approach academic and professional environments with this same mindset. Ev
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
 **Figure:**
-<img src="images/CutThroat_Cisual.png" width="300">
+<img src="images/CutThroat_Visual.png" width="300">
 
 ### 5. Destination Imagine internship
 
