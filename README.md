@@ -46,7 +46,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 1. Fridge Friends - Senior Capstone
 
-![Fridge_Friends]()
+![Fridge_Friends](images/Fridge_Friends_Logo.png)
 
 **Keywords:** Python, Streamlit, software, full stack development, Teamwork
 
