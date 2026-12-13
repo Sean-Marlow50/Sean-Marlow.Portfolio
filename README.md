@@ -14,7 +14,7 @@ University of St. Thomas
 
 ## About Me
 
-Insert my professional introduction here.
+My name is Sean Marlow; I go to the University of St. Thomas. I am a Division I baseball player getting my degrees in Computer Science and Data Science. Throughout my college career I have developed many unique skills to best get work done in hard situations. I have had countless hours of late-night bus rides getting homework and projects completed with my laptop on my lap on a bus driving back from numerous cities. 
 
 ---
 
@@ -84,11 +84,11 @@ Insert my professional introduction here.
 
 **Result:**
 
-### 4. 
+### 4. CutThroutVisuals Database Project
 
-![Fridge_Friends]()
+![CutThroutVisuals]()
 
-**Keywords:** Python, Streamlit, software, full stack development, Teamwork
+**Keywords:** Python, PostGres, Neon DB, Teamwork
 
 **Situation:**
 
@@ -97,3 +97,27 @@ Insert my professional introduction here.
 **Action:**
 
 **Result:**
+
+### 5. Destination Imagine internship
+
+![Destination_Imagination]() 
+
+**Keywords:** WordPress, AI web development, Creativity
+
+**Situation:**
+
+**Obstacle:**
+
+**Action:**
+
+**Result:**
+
+## Resume
+
+---
+
+[View_My_Resyme_(pdf)](resume.pdf)
+
+---
+
+## Holistic Signature Work Reflection 
