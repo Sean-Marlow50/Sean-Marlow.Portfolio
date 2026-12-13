@@ -64,7 +64,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 **Result:** These improvements helped create a more organized and user-friendly application. From this experiences, my technical problem-solving skills, teamwork communication, and user-centered design skills where all strengthened.
 
 **Figure:**
-<img src="images/FF_Visual.png" width="200">
+<img src="images/FF_Visual.png" width="300">
 
 **Link:** [Fridge Friends](https://fridge-sort-capstone-nrfxptq3qnle8z7wmbjshq.streamlit.app/?embed=true)
 
@@ -85,7 +85,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 **Result:** Through my flexibility, adaptability, and technical problem-solving skills, I helped bring employee endpoints up to date with appropriate system configurations and firewall settings. I also helped prepare the necessary documentation for the audit. I completed my responsibilities before the crucial deadline, strengthening both my technical cybersecurity knowledge and my ability to collaborate with individuals from different backgrounds.
 
 **Figure:**
-<img src="images/CMMC_Visual.png" width="200">
+<img src="images/CMMC_Visual.png" width="300">
 
 ### 3. Collegiate Baseball
 
@@ -104,7 +104,7 @@ Creating a winning culture takes more than just the individuals producing on the
 I now approach academic and professional environments with this same mindset. Even when I am not the most experienced or knowledgeable person in the room, I recognize that I can still make meaningful contributions, support those around me, and continue developing my own abilities.
 
 **Figure:**
-<img src="images/Baseball_Visual.jpg" width="200">
+<img src="images/Baseball_Visual.jpg" width="300">
 
 ### 4. CutThroatVisuals Database Project
 
@@ -115,7 +115,7 @@ I now approach academic and professional environments with this same mindset. Ev
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
 **Figure:**
-<img src="images/CutThroat_Cisual.png" width="200">
+<img src="images/CutThroat_Cisual.png" width="300">
 
 ### 5. Destination Imagine internship
 
@@ -126,7 +126,7 @@ I now approach academic and professional environments with this same mindset. Ev
 **Keywords:** WordPress, AI web development, Creativity
 
 **Figure:**
-<img src="images/DI_Visual.png" width="200">
+<img src="images/DI_Visual.png" width="300">
 
 **Link:** [DI Colorado](https://www.dicolorado.com/)
 
