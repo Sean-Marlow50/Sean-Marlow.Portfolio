@@ -48,7 +48,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 1. Fridge Friends - Senior Capstone
 
-![Fridge_Friends](images/Fridge_Friends_Logo.png)
+<img src="mages/Fridge_Friends_Logo.png" width="300">
 
 **Keywords:** Python, Streamlit, software, full stack development, Teamwork
 
@@ -62,7 +62,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 2. Cybersecurity Internship
 
-![Cybersecurity](images/Cornerstone_Logo.png)
+<img src="images/Cornerstone_Logo.png" width="300">
 
 **Keywords:** CMMC level 2, Cybersecurity, TeamWork
 
@@ -76,7 +76,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 3. Collegiate Baseball
 
-![Baseball](images/Baseball_UST.jpg)
+<img src="images/Baseball_UST.jpg" width="300">
 
 **Keywords:** Teamwork, Time management, Leadership, flexibility
 
@@ -90,7 +90,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 4. CutThroutVisuals Database Project
 
-![CutThroutVisuals](images/CutThroutVisuals_Logo.png)
+<img src="images/CutThroutVisuals_Logo.png" width="300">
 
 **Keywords:** Python, PostGres, Neon DB, Teamwork
 
@@ -104,7 +104,7 @@ My academic experiences have developed my passion for problem-solving, technolog
 
 ### 5. Destination Imagine internship
 
-![Destination_Imagination](images/DIColorado_Logo.png) 
+<img src="images/DIColorado_Logo.png" width="300">
 
 **Keywords:** WordPress, AI web development, Creativity
 
